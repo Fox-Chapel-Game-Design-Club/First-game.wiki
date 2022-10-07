@@ -1,0 +1,1 @@
+Welcome to the Github repository for the FC Game Design Club's Boo Bash game (2022-2023)!
